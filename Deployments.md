@@ -16,6 +16,8 @@
 | USX                              | 0xeEB7C7280385AC9fAa609Fbc32AC64Df8ABACC02 | [link](https://sepolia.etherscan.io/address/0xeEB7C7280385AC9fAa609Fbc32AC64Df8ABACC02) |
 | priceOracle                      | 0xBB6f3A8ad841D89675357521907A6Bc57590569F | [link](https://sepolia.etherscan.io/address/0xBB6f3A8ad841D89675357521907A6Bc57590569F) |
 | controller                       | 0x1cD0b4aFA81568F967c769d48607796A6A2E8B71 | [link](https://sepolia.etherscan.io/address/0x1cD0b4aFA81568F967c769d48607796A6A2E8B71) |
+| controllerExtraImplicit          | 0x978078B9036dAC5FA047D910ab129bA6D2ECb513 | [link](https://sepolia.etherscan.io/address/0x978078B9036dAC5FA047D910ab129bA6D2ECb513) |
+| controllerExtraExplicit          | 0x9a1B40d44d1A8B2dE29Cd6D0a5E5aeADF5d0F42a | [link](https://sepolia.etherscan.io/address/0x9a1B40d44d1A8B2dE29Cd6D0a5E5aeADF5d0F42a) |
 | rewardDistributor                | 0xf31D1EF403b7aa9811777f89761CFba2D7B397B9 | [link](https://sepolia.etherscan.io/address/0xf31D1EF403b7aa9811777f89761CFba2D7B397B9) |
 | iWBTC                            | 0x6005cA02F96B02501C45e39124026daFb9eAD00A | [link](https://sepolia.etherscan.io/address/0x6005cA02F96B02501C45e39124026daFb9eAD00A) |
 | iETH                             | 0x30aB1041306B11360a72eBDb0e011135AB619486 | [link](https://sepolia.etherscan.io/address/0x30aB1041306B11360a72eBDb0e011135AB619486) |
