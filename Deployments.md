@@ -4,8 +4,13 @@
 | -------------------------------- | ------------------------------------------ | --------------------------------------------------------------------------------------- |
 | proxyAdmin                       | 0xA10df4d65E2DCEad594219E7d2996C4f8bdAa979 | [link](https://sepolia.etherscan.io/address/0xA10df4d65E2DCEad594219E7d2996C4f8bdAa979) |
 | timelock                         | 0x29aF456D5084603766D9dc127740D92f719eF260 | [link](https://sepolia.etherscan.io/address/0x29aF456D5084603766D9dc127740D92f719eF260) |
+| fixedInterestRateModel           | 0x5cA7DdC0A7a7e1C4EbFdD2bBEF9Eb5e42d86EE61 | [link](https://sepolia.etherscan.io/address/0x5cA7DdC0A7a7e1C4EbFdD2bBEF9Eb5e42d86EE61) |
+| stablePrimaryInterestModel       | 0x2bd0ee211fef397e8BBeAd88B5C895e5092F478e | [link](https://sepolia.etherscan.io/address/0x2bd0ee211fef397e8BBeAd88B5C895e5092F478e) |
 | stablePrimaryInterestSecondModel | 0x632D1B295FA9A8E36500d84404d5316E0cDd3941 | [link](https://sepolia.etherscan.io/address/0x632D1B295FA9A8E36500d84404d5316E0cDd3941) |
+| stableSecondaryInterestModel     | 0xCe6DF50C87518D1C9F245C99B33317e4A962DfE0 | [link](https://sepolia.etherscan.io/address/0xCe6DF50C87518D1C9F245C99B33317e4A962DfE0) |
+| mainPrimaryInterestModel         | 0xad38Bd6d45D1D8FF2B7486406c68EdF301B1eb8B | [link](https://sepolia.etherscan.io/address/0xad38Bd6d45D1D8FF2B7486406c68EdF301B1eb8B) |
 | mainPrimaryInterestSecondModel   | 0xFC05009356A99e003CD5Fb7090ca0EFba8535aD0 | [link](https://sepolia.etherscan.io/address/0xFC05009356A99e003CD5Fb7090ca0EFba8535aD0) |
+| mainSecondaryInterestModel       | 0x605F8Da6ca7B7Bb918A04Ed51A281c601BfC4932 | [link](https://sepolia.etherscan.io/address/0x605F8Da6ca7B7Bb918A04Ed51A281c601BfC4932) |
 | mainSecondaryInterestSecondModel | 0xF9BA268e7f8f6bef80a6c74f916295e1cB50485d | [link](https://sepolia.etherscan.io/address/0xF9BA268e7f8f6bef80a6c74f916295e1cB50485d) |
 | msdController                    | 0x8146fb1875c409bF3350b1485abDEAA4b9CA0B65 | [link](https://sepolia.etherscan.io/address/0x8146fb1875c409bF3350b1485abDEAA4b9CA0B65) |
 | USX                              | 0xeEB7C7280385AC9fAa609Fbc32AC64Df8ABACC02 | [link](https://sepolia.etherscan.io/address/0xeEB7C7280385AC9fAa609Fbc32AC64Df8ABACC02) |
