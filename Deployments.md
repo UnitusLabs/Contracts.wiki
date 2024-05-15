@@ -5,6 +5,7 @@
 | proxyAdmin                       | 0xA10df4d65E2DCEad594219E7d2996C4f8bdAa979 | [link](https://sepolia.etherscan.io/address/0xA10df4d65E2DCEad594219E7d2996C4f8bdAa979) |
 | timelock                         | 0x29aF456D5084603766D9dc127740D92f719eF260 | [link](https://sepolia.etherscan.io/address/0x29aF456D5084603766D9dc127740D92f719eF260) |
 | fixedInterestRateModel           | 0x5cA7DdC0A7a7e1C4EbFdD2bBEF9Eb5e42d86EE61 | [link](https://sepolia.etherscan.io/address/0x5cA7DdC0A7a7e1C4EbFdD2bBEF9Eb5e42d86EE61) |
+| FixedInterestRateSecondModelV2   | 0x332E6656a3E8B05500847Be97EDce6589467652B | [link](https://sepolia.etherscan.io/address/0x332E6656a3E8B05500847Be97EDce6589467652B) |
 | stablePrimaryInterestModel       | 0x2bd0ee211fef397e8BBeAd88B5C895e5092F478e | [link](https://sepolia.etherscan.io/address/0x2bd0ee211fef397e8BBeAd88B5C895e5092F478e) |
 | stablePrimaryInterestSecondModel | 0x632D1B295FA9A8E36500d84404d5316E0cDd3941 | [link](https://sepolia.etherscan.io/address/0x632D1B295FA9A8E36500d84404d5316E0cDd3941) |
 | stableSecondaryInterestModel     | 0xCe6DF50C87518D1C9F245C99B33317e4A962DfE0 | [link](https://sepolia.etherscan.io/address/0xCe6DF50C87518D1C9F245C99B33317e4A962DfE0) |
@@ -34,5 +35,6 @@
 | iMAI                             | 0xfbfAf3b93946f917748b25B44737C8684639cF5F | [link](https://sepolia.etherscan.io/address/0xfbfAf3b93946f917748b25B44737C8684639cF5F) |
 | irETH                            | 0x8c1598b991b5c32c8A6E55FE04e5A1a12B1227C8 | [link](https://sepolia.etherscan.io/address/0x8c1598b991b5c32c8A6E55FE04e5A1a12B1227C8) |
 | iFRAX                            | 0xec97F8eb10a7602a64f9E396299769c3012CA1ff | [link](https://sepolia.etherscan.io/address/0xec97f8eb10a7602a64f9e396299769c3012ca1ff) |
+| iMUSX                            | 0x87E63F6Ee8F6752Db64E29603ac7AD078D9506Ed | [link](https://sepolia.etherscan.io/address/0x87E63F6Ee8F6752Db64E29603ac7AD078D9506Ed) |
 | DefaultTimeLock                  | 0xC55899Aa08F775EccC53D445f68a6e79151A42e9 | [link](https://sepolia.etherscan.io/address/0xC55899Aa08F775EccC53D445f68a6e79151A42e9) |
 | TimeLockStrategy                 | 0x63Fde67AbCcCAccC5d8fDaA46DfD17B48F7516B6 | [link](https://sepolia.etherscan.io/address/0x63Fde67AbCcCAccC5d8fDaA46DfD17B48F7516B6) |
