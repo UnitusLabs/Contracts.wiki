@@ -50,3 +50,16 @@ Prefer to keep it as it is.
 
 ### 6. Currently the ownership is ultimately controlled by a MultiSig.
 
+**Possible solution:** 
+Prefer to keep it as it is.
+
+### 7. Manipulation of iToken when `TotalSupply` is zero can lead to implicit minimum deposit amount and loss of user funds due to rounding errors
+
+**Issue description:** 
+
+iToken contract could be manipulated when totalSupply is 0, leads to implicit minimum deposit amount and loss of user funds due to rounding errors.
+
+**Possible solution:**
+
+when new asset is deployed, make sure a small size will be deposited.
+
