@@ -8,6 +8,8 @@
 | stablePrimaryInterestModel | 0x233F5634e3A325be2E2dc362e378A67D8347B9BF | [link](https://basescan.org/address/0x233F5634e3A325be2E2dc362e378A67D8347B9BF) |
 | mainPrimaryInterestModel   | 0xb3800Bfb3EC116330F4bb083a3ea30d677c50155 | [link](https://basescan.org/address/0xb3800Bfb3EC116330F4bb083a3ea30d677c50155) |
 | priceOracle                | 0x4B60aA7777c96D595c4a662B654D73F579fF3650 | [link](https://basescan.org/address/0x4B60aA7777c96D595c4a662B654D73F579fF3650) |
+| L2ChainlinkHeartbeatModel  | 0x9913Ed5DD13E507D94d4118d96bd057F825e04f8 | [link](https://basescan.org/address/0x9913Ed5DD13E507D94d4118d96bd057F825e04f8) |
+| Layer2PosterModel          | 0x4640DdDD85583D19460f3abAd3ce032EFcF9CCe5 | [link](https://basescan.org/address/0x4640DdDD85583D19460f3abAd3ce032EFcF9CCe5) |
 | controller                 | 0xBae8d153331129EB40E390A7Dd485363135fcE22 | [link](https://basescan.org/address/0xBae8d153331129EB40E390A7Dd485363135fcE22) |
 | controllerExtraImplicit    | 0x95c06b4b6902b0aE37dDFf281d2c785313C86691 | [link](https://basescan.org/address/0x95c06b4b6902b0aE37dDFf281d2c785313C86691) |
 | controllerExtraExplicit    | 0xd556fb139a36F5EA809636B9858C5e3fe1613EA4 | [link](https://basescan.org/address/0xd556fb139a36F5EA809636B9858C5e3fe1613EA4) |
