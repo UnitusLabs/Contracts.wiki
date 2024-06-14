@@ -14,6 +14,8 @@
 | controllerExtraImplicit          | 0x95c06b4b6902b0aE37dDFf281d2c785313C86691 | [link](https://basescan.org/address/0x95c06b4b6902b0aE37dDFf281d2c785313C86691) |
 | controllerExtraExplicit          | 0xd556fb139a36F5EA809636B9858C5e3fe1613EA4 | [link](https://basescan.org/address/0xd556fb139a36F5EA809636B9858C5e3fe1613EA4) |
 | rewardDistributor                | 0xE08020a6517c1AD321D47c45Efbe1d76F5035d75 | [link](https://basescan.org/address/0xE08020a6517c1AD321D47c45Efbe1d76F5035d75) |
+| defaultTimeLock                  | 0xD614E4a3C1152812Da43E824930376AA8b7D8B1d | [link](https://basescan.org/address/0xD614E4a3C1152812Da43E824930376AA8b7D8B1d) |
+| timeLockStrategy                 | 0x4ca6A624808a7B248238c138558CA3047d9E2E3F | [link](https://basescan.org/address/0x4ca6A624808a7B248238c138558CA3047d9E2E3F) |
 | iETH                             | 0x76B5f31A3A6048A437AfD86be6E1a40888Dc8Bba | [link](https://basescan.org/address/0x76B5f31A3A6048A437AfD86be6E1a40888Dc8Bba) |
 | iwstETH                          | 0xf8fBD6202FBcfC607E31A99300e6c84C2645902f | [link](https://basescan.org/address/0xf8fBD6202FBcfC607E31A99300e6c84C2645902f) |
 | icbETH                           | 0x6D9Ce334C2cc6b80a4cddf9aEA6D3F4683cf4a50 | [link](https://basescan.org/address/0x6D9Ce334C2cc6b80a4cddf9aEA6D3F4683cf4a50) |
