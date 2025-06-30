@@ -65,5 +65,5 @@ when new asset is deployed, make sure a small size will be deposited.
 
 **Additional statement:**
 
-projects like sUSX and vaults, etc—where the share value is determined by an exchange rate—have similar issues, so we won’t list them separately.
+projects like sUSX, sDF and vaults, etc—where the share value is determined by an exchange rate—have similar issues, so we won’t list them separately.
 
