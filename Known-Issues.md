@@ -63,3 +63,7 @@ iToken contract could be manipulated when totalSupply is 0, leads to implicit mi
 
 when new asset is deployed, make sure a small size will be deposited.
 
+**Additional statement:**
+
+projects like sUSX and vaults, etc—where the share value is determined by an exchange rate—have similar issues, so we won’t list them separately.
+
