@@ -96,3 +96,10 @@ The protocol team reserves the right of final interpretation for:
 
 •	Deciding reward amounts within the published bounty framework
 
+## Public Audit Reports
+
+1. https://github.com/dforce-network/documents/tree/master/audit_report/Lending
+
+2. https://github.com/UnitusLabs/Contracts/tree/main/docs/audit
+
+
