@@ -1,3 +1,4 @@
+## Known Issues
 ### 1. Manipulation of global daily limits on `TimeLockStrategy`.
 
 **Issue description:** 
@@ -66,4 +67,32 @@ when new asset is deployed, make sure a small size will be deposited.
 **Additional statement:**
 
 projects like sUSX, sDF and vaults, etc—where the share value is determined by an exchange rate—have similar issues, so we won’t list them separately.
+
+## Declared Exceptions
+
+The following categories are not eligible under this bounty program:
+
+•	Oracle manipulation that relies on external feeds beyond protocol’s direct control
+
+•	Attacks requiring governance/admin role compromise
+
+•	Attacks requiring collusion with centralized infrastructure (RPC providers, validators, custodians, etc.)
+
+•	Attacks relying on extreme or unrealistic market conditions that cannot occur in practice (e.g., infinite liquidity, oracle returning 0 price permanently)
+
+## Public / Out-of-Scope Issues
+
+•	Vulnerabilities that have been publicly disclosed, acknowledged, or patched prior to report submission
+
+•	Duplicated submissions — only the first valid report will be considered for bounty
+
+## Final Interpretation
+
+The protocol team reserves the right of final interpretation for:
+
+•	Determining issue validity
+
+•	Assigning severity levels
+
+•	Deciding reward amounts within the published bounty framework
 
