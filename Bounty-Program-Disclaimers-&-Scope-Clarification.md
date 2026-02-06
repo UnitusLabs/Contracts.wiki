@@ -68,6 +68,15 @@ when new asset is deployed, make sure a small size will be deposited.
 
 projects like sUSX, sDF and vaults, etc—where the share value is determined by an exchange rate—have similar issues, so we won’t list them separately.
 
+### 8. Debt ceiling bypass via floor division in segregation mode
+A user can exceed the segregation mode debt ceiling by repeatedly borrowing amounts too small. While the issue does exist theoretically, the practical constraints like gas costs and collateral requirements are consistent with our own assessment that the risk to the protocol is minimal.
+
+### 9. Interests don't accrue across all collaterals and borrowings in user's position, results in non-realtime equity check.
+This represents an intentional design decision rather than a security vulnerability in two aspects:
+1. balance gas cost during liquidation, accruing all markets on every borrow or liquidation would impose significant gas costs, especially for positions with multiple collaterals.
+2. no realistic risk to Protocol Solvency, in practice, accrual occurs frequently through user interactions, keepers, or normal market activity, making the window for sustained insolvency negligible.
+
+
 ## Declared Exceptions
 
 The following categories are not eligible under this bounty program:
