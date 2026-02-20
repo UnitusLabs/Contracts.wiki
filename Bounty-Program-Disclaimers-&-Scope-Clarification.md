@@ -76,6 +76,11 @@ This represents an intentional design decision rather than a security vulnerabil
 1. balance gas cost during liquidation, accruing all markets on every borrow or liquidation would impose significant gas costs, especially for positions with multiple collaterals.
 2. no realistic risk to Protocol Solvency, in practice, accrual occurs frequently through user interactions, keepers, or normal market activity, making the window for sustained insolvency negligible.
 
+### 10. Debt ceiling for Segragated asset does not accrue interests
+The debt ceiling is a limit on the principal borrowed (valued in USD at the time of borrowing) rather than the total outstanding debt including interest due to:
+1. Gas Efficiency: To update the debt ceiling counter with interest, the protocol would need to roll over the interest for every single borrower using that specific segregated collateral every time anyone interacts with it. This would be extremely expensive in terms of gas.
+2. Definition of Exposure: The debt ceiling is designed to limit the origination of debt. It is a gatekeeper for how much initial capital can be pulled out against a risky asset. While interest grows the debt, the primary risk the protocol manages with this ceiling is the Bad Debt risk from the initial principal if the collateral's price crashes to zero.
+
 
 ## Declared Exceptions
 
