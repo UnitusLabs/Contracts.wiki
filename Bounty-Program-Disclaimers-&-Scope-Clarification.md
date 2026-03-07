@@ -81,7 +81,7 @@ The debt ceiling is a limit on the principal borrowed (valued in USD at the time
 1. Gas Efficiency: To update the debt ceiling counter with interest, the protocol would need to roll over the interest for every single borrower using that specific segregated collateral every time anyone interacts with it. This would be extremely expensive in terms of gas.
 2. Definition of Exposure: The debt ceiling is designed to limit the origination of debt. It is a gatekeeper for how much initial capital can be pulled out against a risky asset. While interest grows the debt, the primary risk the protocol manages with this ceiling is the Bad Debt risk from the initial principal if the collateral's price crashes to zero.
 
-### 11. iETH using transfer instead of call
+### 11. iETH using transfer instead of call (same strategy in TimelockDelay funds claim)
 Mainly for the purpose of re-entrancy protection, we will not introduce unnecessary changes that could create risks at this point.
 
 
