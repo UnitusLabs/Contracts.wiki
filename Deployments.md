@@ -4,8 +4,8 @@
 | proxyAdmin                       | 0x4FF0455bcfBB5886607c078E0F43Efb5DE34DeF4 | [link](https://etherscan.io/address/0x4FF0455bcfBB5886607c078E0F43Efb5DE34DeF4) |
 | timelock                         | 0x17e66B1e0260C930bfA567ff3ab5c71794279b94 | [link](https://etherscan.io/address/0x17e66B1e0260C930bfA567ff3ab5c71794279b94) |
 | msdController                    | 0x45677a101D70E9910C418D9426bC6c5874CE2Fd7 | [link](https://etherscan.io/address/0x45677a101D70E9910C418D9426bC6c5874CE2Fd7) |
-| oracle                           | 0xb4De37b03f7AcE98FB795572B18aE3CFae85A628 | [link](https://etherscan.io/address/0xb4De37b03f7AcE98FB795572B18aE3CFae85A628) |
-| rewardDistributor                | 0x8fAeF85e436a8dd85D8E636Ea22E3b90f1819564 | [link](https://etherscan.io/address/0x8fAeF85e436a8dd85D8E636Ea22E3b90f1819564) |
+| oracle V3                        | 0xb4De37b03f7AcE98FB795572B18aE3CFae85A628 | [link](https://etherscan.io/address/0xb4De37b03f7AcE98FB795572B18aE3CFae85A628) |
+| rewardDistributor (deprecated)   | 0x8fAeF85e436a8dd85D8E636Ea22E3b90f1819564 | [link](https://etherscan.io/address/0x8fAeF85e436a8dd85D8E636Ea22E3b90f1819564) |
 | upgradeHelper                    | 0xF535cbef081350354b0939Eac2db7dca7015D10D | [link](https://etherscan.io/address/0xF535cbef081350354b0939Eac2db7dca7015D10D) |
 | FixedInterestRateSecondModelV2   | 0xC6ddCEEd99620E8A8c91fe36FDF5681d9E3245f9 | [link](https://etherscan.io/address/0xC6ddCEEd99620E8A8c91fe36FDF5681d9E3245f9) |
 | MainPrimaryInterestSecondModel   | 0x2dcCE99fbd573Fabdbf3314aC885414B7051f9Cb | [link](https://etherscan.io/address/0x2dcCE99fbd573Fabdbf3314aC885414B7051f9Cb) |
@@ -57,8 +57,8 @@
 | proxyAdmin                       | 0xc9aa79F70ac4a11619c649e857D74F517bBFeE47 | [link](https://arbiscan.io/address/0xc9aa79F70ac4a11619c649e857D74F517bBFeE47) |
 | timelock                         | 0x1E96e916A64199069CcEA2E6Cf4D63d30a61b93d | [link](https://arbiscan.io/address/0x1E96e916A64199069CcEA2E6Cf4D63d30a61b93d) |
 | msdController                    | 0x38a5585d347E8DFc3965C1914498EAfbDeD7c5Ff | [link](https://arbiscan.io/address/0x38a5585d347E8DFc3965C1914498EAfbDeD7c5Ff) |
-| oracle                           | 0xbb6a6874C91231056646A6FEcE0b2038Fb467B2c | [link](https://arbiscan.io/address/0xbb6a6874C91231056646A6FEcE0b2038Fb467B2c) |
-| rewardDistributor                | 0xF45e2ae152384D50d4e9b08b8A1f65F0d96786C3 | [link](https://arbiscan.io/address/0xF45e2ae152384D50d4e9b08b8A1f65F0d96786C3) |
+| oracle V3                        | 0xbb6a6874C91231056646A6FEcE0b2038Fb467B2c | [link](https://arbiscan.io/address/0xbb6a6874C91231056646A6FEcE0b2038Fb467B2c) |
+| rewardDistributor (deprecated)   | 0xF45e2ae152384D50d4e9b08b8A1f65F0d96786C3 | [link](https://arbiscan.io/address/0xF45e2ae152384D50d4e9b08b8A1f65F0d96786C3) |
 | RewardDistributorSecondV3_Impl   | 0x8C6Fff9B0DDCdE9429B1087De6E7F2fdcA3d0D25 | [link](https://arbiscan.io/address/0x8C6Fff9B0DDCdE9429B1087De6E7F2fdcA3d0D25) |
 | upgradeHelper                    | 0xD306e08742E9062fe2F4E62f6D52B3bb712f975e | [link](https://arbiscan.io/address/0xD306e08742E9062fe2F4E62f6D52B3bb712f975e) |
 | FixedInterestRateSecondModelV2   | 0xFCfA4F413a1FA3b4d290C290aDAf7Bf9270269AE | [link](https://arbiscan.io/address/0xFCfA4F413a1FA3b4d290C290aDAf7Bf9270269AE) |
@@ -99,8 +99,8 @@
 | proxyAdmin                       | 0x1C4d5eCFBf2AF57251f20a524D0f0c1b4f6ED1C9 | [link](https://optimistic.etherscan.io/address/0x1C4d5eCFBf2AF57251f20a524D0f0c1b4f6ED1C9) |
 | timelock                         | 0x0D535ca4C27f0C25a20e2D474Ee3E99c1316BAfe | [link](https://optimistic.etherscan.io/address/0x0D535ca4C27f0C25a20e2D474Ee3E99c1316BAfe) |
 | msdController                    | 0x9E8B68E17441413b26C2f18e741EAba69894767c | [link](https://optimistic.etherscan.io/address/0x9E8B68E17441413b26C2f18e741EAba69894767c) |
-| oracle                           | 0x480798e9496A99E6A48948ab478807079289C4C1 | [link](https://optimistic.etherscan.io/address/0x480798e9496A99E6A48948ab478807079289C4C1) |
-| rewardDistributor                | 0x870ac6a76A30742800609F205c741E86Db9b71a2 | [link](https://optimistic.etherscan.io/address/0x870ac6a76A30742800609F205c741E86Db9b71a2) |
+| oracle V3                        | 0x480798e9496A99E6A48948ab478807079289C4C1 | [link](https://optimistic.etherscan.io/address/0x480798e9496A99E6A48948ab478807079289C4C1) |
+| rewardDistributor (deprecated)   | 0x870ac6a76A30742800609F205c741E86Db9b71a2 | [link](https://optimistic.etherscan.io/address/0x870ac6a76A30742800609F205c741E86Db9b71a2) |
 | RewardDistributorSecondV3_Impl   | 0xEc71C5826CB12b22a4dB4AFEe2FC35e710E904f8 | [link](https://optimistic.etherscan.io/address/0xEc71C5826CB12b22a4dB4AFEe2FC35e710E904f8) |
 | upgradeHelper                    | 0x2c17F6eB4Dd5f8582F018130a593f614Eb8146D8 | [link](https://optimistic.etherscan.io/address/0x2c17F6eB4Dd5f8582F018130a593f614Eb8146D8) |
 | FixedInterestRateSecondModelV2   | 0xCE98d61C3391a746E1812d26CF4d634B44CD8BF6 | [link](https://optimistic.etherscan.io/address/0xCE98d61C3391a746E1812d26CF4d634B44CD8BF6) |
@@ -139,8 +139,8 @@
 | proxyAdmin                       | 0x7e2dc2b896b7aac98d6ee8e954d3f5bdcc90076b | [link](https://polygonscan.com/address/0x7e2dc2b896b7aac98d6ee8e954d3f5bdcc90076b) |
 | timelock                         | 0x1C4d5eCFBf2AF57251f20a524D0f0c1b4f6ED1C9 | [link](https://polygonscan.com/address/0x1C4d5eCFBf2AF57251f20a524D0f0c1b4f6ED1C9) |
 | msdController                    | 0x40BE37096ce3b8A2E9eC002468Ab91071501C499 | [link](https://polygonscan.com/address/0x40BE37096ce3b8A2E9eC002468Ab91071501C499) |
-| oracle                           | 0xD2DE888007e7F417CeC5C9119c48E18250cBe1Df | [link](https://polygonscan.com/address/0xD2DE888007e7F417CeC5C9119c48E18250cBe1Df) |
-| rewardDistributor                | 0x47C19A2ab52DA26551A22e2b2aEED5d19eF4022F | [link](https://polygonscan.com/address/0x47C19A2ab52DA26551A22e2b2aEED5d19eF4022F) |
+| oracle V3                        | 0xD2DE888007e7F417CeC5C9119c48E18250cBe1Df | [link](https://polygonscan.com/address/0xD2DE888007e7F417CeC5C9119c48E18250cBe1Df) |
+| rewardDistributor (deprecated)   | 0x47C19A2ab52DA26551A22e2b2aEED5d19eF4022F | [link](https://polygonscan.com/address/0x47C19A2ab52DA26551A22e2b2aEED5d19eF4022F) |
 | RewardDistributorSecondV3_Impl   | 0xF4266178c2B1Fce48BEB9d648a806226FD945555 | [link](https://polygonscan.com/address/0xF4266178c2B1Fce48BEB9d648a806226FD945555) |
 | upgradeHelper                    | 0xf421D1D99986Bef5e84Cfee5F768Cb412c7B2372 | [link](https://polygonscan.com/address/0xf421D1D99986Bef5e84Cfee5F768Cb412c7B2372) |
 | MainPrimaryInterestSecondModel   | 0xC6ddCEEd99620E8A8c91fe36FDF5681d9E3245f9 | [link](https://polygonscan.com/address/0xC6ddCEEd99620E8A8c91fe36FDF5681d9E3245f9) |
@@ -173,8 +173,8 @@
 | proxyAdmin                       | 0x0800604DA276c1D5e9c2C7FEC0e3b43FAb1Ca61a | [link](https://bscscan.com/address/0x0800604DA276c1D5e9c2C7FEC0e3b43FAb1Ca61a) |
 | timelock                         | 0x8C3984Fb0F649c304D68DB69457DBF137D156D7a | [link](https://bscscan.com/address/0x8C3984Fb0F649c304D68DB69457DBF137D156D7a) |
 | msdController                    | 0x4601d9C8dEF18c101496deC0A4864e8751295Bee | [link](https://bscscan.com/address/0x4601d9C8dEF18c101496deC0A4864e8751295Bee) |
-| oracle                           | 0x08A8c406b69a9312bCe46A07c58871E2d82d71fA | [link](https://bscscan.com/address/0x08A8c406b69a9312bCe46A07c58871E2d82d71fA) |
-| rewardDistributor                | 0x6fC21a5a767212E8d366B3325bAc2511bDeF0Ef4 | [link](https://bscscan.com/address/0x6fC21a5a767212E8d366B3325bAc2511bDeF0Ef4) |
+| oracle V3                        | 0x08A8c406b69a9312bCe46A07c58871E2d82d71fA | [link](https://bscscan.com/address/0x08A8c406b69a9312bCe46A07c58871E2d82d71fA) |
+| rewardDistributor (deprecated)   | 0x6fC21a5a767212E8d366B3325bAc2511bDeF0Ef4 | [link](https://bscscan.com/address/0x6fC21a5a767212E8d366B3325bAc2511bDeF0Ef4) |
 | RewardDistributorSecondV3_Impl   | 0xEc71C5826CB12b22a4dB4AFEe2FC35e710E904f8 | [link](https://bscscan.com/address/0xEc71C5826CB12b22a4dB4AFEe2FC35e710E904f8) |
 | upgradeHelper                    | 0xB9798FaC12006bd3dCD3685B9a7A5bd71CbB6E48 | [link](https://bscscan.com/address/0xB9798FaC12006bd3dCD3685B9a7A5bd71CbB6E48) |
 | BNBLikeInterestSecondModel       | 0x792254876bDd3eAE31bd56a6Dc71fA18f778BCF9 | [link](https://bscscan.com/address/0x792254876bDd3eAE31bd56a6Dc71fA18f778BCF9) |
@@ -228,8 +228,8 @@
 | proxyAdmin                       | 0xD037c36dbc81a8890728D850E080e38F6EeB95EF | [link](https://evm.confluxscan.net/address/0xD037c36dbc81a8890728D850E080e38F6EeB95EF) |
 | timelock                         | 0x3f9E89ce069C3a5CAD749C9D953E9b57bEcCb236 | [link](https://evm.confluxscan.net/address/0x3f9E89ce069C3a5CAD749C9D953E9b57bEcCb236) |
 | msdController                    | 0x13c0361698A38Ec1200C8BEC722F4D9aD0A2f558 | [link](https://evm.confluxscan.net/address/0x13c0361698A38Ec1200C8BEC722F4D9aD0A2f558) |
-| oracle                           | 0xfd3868B848B5D9eD3583938B4db4746415bD43a3 | [link](https://evm.confluxscan.net/address/0xfd3868B848B5D9eD3583938B4db4746415bD43a3) |
-| rewardDistributor                | 0x3482f35B866E24D85AC29FfdbcD4A89EC65288c0 | [link](https://evm.confluxscan.net/address/0x3482f35B866E24D85AC29FfdbcD4A89EC65288c0) |
+| oracle V3                        | 0xfd3868B848B5D9eD3583938B4db4746415bD43a3 | [link](https://evm.confluxscan.net/address/0xfd3868B848B5D9eD3583938B4db4746415bD43a3) |
+| rewardDistributor (deprecated)   | 0x3482f35B866E24D85AC29FfdbcD4A89EC65288c0 | [link](https://evm.confluxscan.net/address/0x3482f35B866E24D85AC29FfdbcD4A89EC65288c0) |
 | RewardDistributorSecondV3_Impl   | 0x7a2F91Ab4D5E97dE41c1df46d4A923D40CE224Dd | [link](https://evm.confluxscan.net/address/0x7a2F91Ab4D5E97dE41c1df46d4A923D40CE224Dd) |
 | upgradeHelper                    | 0x949725b8fac9aa5276E936b3387A974dF507C392 | [link](https://evm.confluxscan.net/address/0x949725b8fac9aa5276E936b3387A974dF507C392) |
 | MainPrimaryInterestSecondModel   | 0x0217225f03EE76F680120c38467B9a8250C3D8CC | [link](https://evm.confluxscan.net/address/0x0217225f03EE76F680120c38467B9a8250C3D8CC) |
@@ -258,15 +258,15 @@
 | USX                              | 0xc142171B138DB17a1B7Cb999C44526094a4dae05 | [link](https://basescan.org/address/0xc142171B138DB17a1B7Cb999C44526094a4dae05) |
 | stablePrimaryInterestSecondModel | 0x233F5634e3A325be2E2dc362e378A67D8347B9BF | [link](https://basescan.org/address/0x233F5634e3A325be2E2dc362e378A67D8347B9BF) |
 | mainPrimaryInterestSecondModel   | 0xb3800Bfb3EC116330F4bb083a3ea30d677c50155 | [link](https://basescan.org/address/0xb3800Bfb3EC116330F4bb083a3ea30d677c50155) |
-| priceOracle                      | 0x4B60aA7777c96D595c4a662B654D73F579fF3650 | [link](https://basescan.org/address/0x4B60aA7777c96D595c4a662B654D73F579fF3650) |
+| oracle V3                        | 0x4B60aA7777c96D595c4a662B654D73F579fF3650 | [link](https://basescan.org/address/0x4B60aA7777c96D595c4a662B654D73F579fF3650) |
 | L2ChainlinkHeartbeatModel        | 0x9913Ed5DD13E507D94d4118d96bd057F825e04f8 | [link](https://basescan.org/address/0x9913Ed5DD13E507D94d4118d96bd057F825e04f8) |
 | Layer2PosterModel                | 0x4640DdDD85583D19460f3abAd3ce032EFcF9CCe5 | [link](https://basescan.org/address/0x4640DdDD85583D19460f3abAd3ce032EFcF9CCe5) |
 | controller                       | 0xBae8d153331129EB40E390A7Dd485363135fcE22 | [link](https://basescan.org/address/0xBae8d153331129EB40E390A7Dd485363135fcE22) |
 | controllerExtraImplicit          | 0x95c06b4b6902b0aE37dDFf281d2c785313C86691 | [link](https://basescan.org/address/0x95c06b4b6902b0aE37dDFf281d2c785313C86691) |
 | controllerExtraExplicit          | 0xd556fb139a36F5EA809636B9858C5e3fe1613EA4 | [link](https://basescan.org/address/0xd556fb139a36F5EA809636B9858C5e3fe1613EA4) |
-| rewardDistributor                | 0xE08020a6517c1AD321D47c45Efbe1d76F5035d75 | [link](https://basescan.org/address/0xE08020a6517c1AD321D47c45Efbe1d76F5035d75) |
-| defaultTimeLock                  | 0xD614E4a3C1152812Da43E824930376AA8b7D8B1d | [link](https://basescan.org/address/0xD614E4a3C1152812Da43E824930376AA8b7D8B1d) |
-| timeLockStrategy                 | 0x4ca6A624808a7B248238c138558CA3047d9E2E3F | [link](https://basescan.org/address/0x4ca6A624808a7B248238c138558CA3047d9E2E3F) |
+| rewardDistributor (deprecated)   | 0xE08020a6517c1AD321D47c45Efbe1d76F5035d75 | [link](https://basescan.org/address/0xE08020a6517c1AD321D47c45Efbe1d76F5035d75) |
+| defaultTimeLock (deprecated)     | 0xD614E4a3C1152812Da43E824930376AA8b7D8B1d | [link](https://basescan.org/address/0xD614E4a3C1152812Da43E824930376AA8b7D8B1d) |
+| timeLockStrategy (deprecated)    | 0x4ca6A624808a7B248238c138558CA3047d9E2E3F | [link](https://basescan.org/address/0x4ca6A624808a7B248238c138558CA3047d9E2E3F) |
 | iETH                             | 0x76B5f31A3A6048A437AfD86be6E1a40888Dc8Bba | [link](https://basescan.org/address/0x76B5f31A3A6048A437AfD86be6E1a40888Dc8Bba) |
 | iwstETH                          | 0xf8fBD6202FBcfC607E31A99300e6c84C2645902f | [link](https://basescan.org/address/0xf8fBD6202FBcfC607E31A99300e6c84C2645902f) |
 | icbETH                           | 0x6D9Ce334C2cc6b80a4cddf9aEA6D3F4683cf4a50 | [link](https://basescan.org/address/0x6D9Ce334C2cc6b80a4cddf9aEA6D3F4683cf4a50) |
