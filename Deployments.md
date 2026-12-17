@@ -51,7 +51,7 @@
 | ixBTC                            | 0x4013e6754634ca99aF31b5717Fa803714fA07B35 | [link](https://etherscan.io/address/0x4013e6754634ca99aF31b5717Fa803714fA07B35) |
 | ixETH                            | 0x237C69E082A94d37EBdc92a84b58455872e425d6 | [link](https://etherscan.io/address/0x237C69E082A94d37EBdc92a84b58455872e425d6) |
 
-## Arbitrum
+## Arbitrum (Off-boarded, only withdraw, repay, liquidate allowed)
 | Contract                         | Address                                    | Link                                                                           |
 |:---------------------------------|:-------------------------------------------|:-------------------------------------------------------------------------------|
 | proxyAdmin                       | 0xc9aa79F70ac4a11619c649e857D74F517bBFeE47 | [link](https://arbiscan.io/address/0xc9aa79F70ac4a11619c649e857D74F517bBFeE47) |
@@ -93,7 +93,7 @@
 | isUSX                            | 0xB276FB21e29E8055044d31d093F8f1A4a88CA0BC | [link](https://arbiscan.io/address/0xB276FB21e29E8055044d31d093F8f1A4a88CA0BC) |
 | iwstETH                          | 0xa8bAd6CE1937F8e047bcA239Cff1f2224B899b23 | [link](https://arbiscan.io/address/0xa8bAd6CE1937F8e047bcA239Cff1f2224B899b23) |
 
-## Optimism
+## Optimism (Off-boarded, only withdraw, repay, liquidate allowed)
 | Contract                         | Address                                    | Link                                                                                       |
 |:---------------------------------|:-------------------------------------------|:-------------------------------------------------------------------------------------------|
 | proxyAdmin                       | 0x1C4d5eCFBf2AF57251f20a524D0f0c1b4f6ED1C9 | [link](https://optimistic.etherscan.io/address/0x1C4d5eCFBf2AF57251f20a524D0f0c1b4f6ED1C9) |
@@ -133,7 +133,7 @@
 | isUSX                            | 0xc0BD38f08CDb278d0ff39E5c1996e4dc5062309C | [link](https://optimistic.etherscan.io/address/0xc0BD38f08CDb278d0ff39E5c1996e4dc5062309C) |
 | iwstETH                          | 0x4B3488123649E8A671097071A02DA8537fE09A16 | [link](https://optimistic.etherscan.io/address/0x4B3488123649E8A671097071A02DA8537fE09A16) |
 
-## Polygon
+## Polygon (Off-boarded, only withdraw, repay, liquidate allowed)
 | Contract                         | Address                                    | Link                                                                               |
 |:---------------------------------|:-------------------------------------------|:-----------------------------------------------------------------------------------|
 | proxyAdmin                       | 0x7e2dc2b896b7aac98d6ee8e954d3f5bdcc90076b | [link](https://polygonscan.com/address/0x7e2dc2b896b7aac98d6ee8e954d3f5bdcc90076b) |
@@ -166,7 +166,7 @@
 | iWBTC                            | 0x94a14Ba6E59f4BE36a77041Ef5590Fe24445876A | [link](https://polygonscan.com/address/0x94a14Ba6E59f4BE36a77041Ef5590Fe24445876A) |
 | iWETH                            | 0x0c92617dF0753Af1CaB2d9Cc6A56173970d81740 | [link](https://polygonscan.com/address/0x0c92617dF0753Af1CaB2d9Cc6A56173970d81740) |
 
-## BSC
+## BSC (Off-boarded, only withdraw, repay, liquidate allowed)
 
 | Contract                         | Address                                    | Link                                                                           |
 |:---------------------------------|:-------------------------------------------|:-------------------------------------------------------------------------------|
@@ -249,7 +249,7 @@
 | iUSX                             | 0x6f87b39a2e36F205706921d81a6861B655db6358 | [link](https://evm.confluxscan.net/address/0x6f87b39a2e36F205706921d81a6861B655db6358) |
 | iWBTC                            | 0xE08020a6517c1AD321D47c45Efbe1d76F5035d75 | [link](https://evm.confluxscan.net/address/0xE08020a6517c1AD321D47c45Efbe1d76F5035d75) |
 
-## Base Contracts
+## Base (Off-boarded, only withdraw, repay, liquidate allowed)
 |                                  | address                                    | link                                                                            |
 | :------------------------------- | :----------------------------------------- | :------------------------------------------------------------------------------ |
 | proxyAdmin                       | 0x3BbB16351059D7405b2C41D9Fb9B89d71A8A1A4f | [link](https://basescan.org/address/0x3BbB16351059D7405b2C41D9Fb9B89d71A8A1A4f) |
